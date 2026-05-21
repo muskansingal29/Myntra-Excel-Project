@@ -114,7 +114,7 @@ git clone https://github.com/muskansingal29/Myntra-Excel-Project.git
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   <!-- Replace the # below with your LinkedIn profile link -->
-  <a href="#">
+  <a href="https://www.linkedin.com/in/muskan-singal-64ab26211/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 </p>
